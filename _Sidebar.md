@@ -4,4 +4,4 @@
 
 [Project Page](https://sharkbyteprojects.github.io/asynCmd/)
 
-[Add Content](https://github.com/Sharkbyteprojects/asynCmd/issues/new?assignees=&labels=documentation&template=documentation.md&title=%5BDocumentation%5D+-+)
+[Add Content to this Wiki](https://github.com/Sharkbyteprojects/asynCmd/issues/new?assignees=&labels=documentation&template=documentation.md&title=%5BDocumentation%5D+-+)
