@@ -2,3 +2,4 @@
 # Welcome to the asynCmd wiki!
 
 - [Command Usage](https://github.com/Sharkbyteprojects/asynCmd/wiki/Command-Help)
+- [Compile and Add to path](https://github.com/Sharkbyteprojects/asynCmd/wiki/Compile-the-C---files-Under-linux)
